@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-11-29T23:50:47+05:30",
-  "window_from": "2026-11-20",
-  "window_through": "2026-11-26",
-  "window_label": "20 Nov \u2013 26 Nov",
+  "fetched_at": "2026-11-30T11:41:39+05:30",
+  "window_from": "2026-11-23",
+  "window_through": "2026-11-29",
+  "window_label": "23 Nov \u2013 29 Nov",
   "values": {
-    "core": 701423,
-    "english": 61628,
-    "junior": 20911,
-    "health": 1822,
-    "hukum": 11381,
-    "alphi": 2831
+    "core": 679893,
+    "english": 58939,
+    "junior": 20573,
+    "health": 1908,
+    "hukum": 10592,
+    "alphi": 3106
   }
 }
