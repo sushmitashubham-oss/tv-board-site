@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-08T13:40:42+05:30",
+  "fetched_at": "2026-12-08T16:37:02+05:30",
   "window_from": "2026-11-25",
   "window_through": "2026-12-01",
   "window_label": "25 Nov \u2013 1 Dec",
   "values": {
-    "core": 642406,
-    "english": 229952,
-    "junior": 208990,
-    "health": 3781,
-    "hukum": 9643,
-    "alphi": 3888
+    "core": 630456,
+    "english": 229330,
+    "junior": 212575,
+    "health": 3926,
+    "hukum": 10379,
+    "alphi": 4129
   }
 }
