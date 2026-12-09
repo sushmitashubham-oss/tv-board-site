@@ -1,8 +1,8 @@
 {
   "fetched_at": "2026-12-09T09:11:26+05:30",
-  "window_from": "2026-11-25",
-  "window_through": "2026-12-01",
-  "window_label": "25 Nov \u2013 1 Dec",
+  "window_from": "2026-12-02",
+  "window_through": "2026-12-08",
+  "window_label": "2 Dec \u2013 8 Dec",
   "values": {
     "core": 622436,
     "english": 229858,
